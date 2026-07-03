@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Istanbul Picnic - турецкая кухня в Семее</title>
+  <meta name="description" content="Istanbul Picnic - одно из первых халяль-кафе Семея с 1998 года. Турецкая кухня, завтраки, кофе и уютная атмосфера каждый день с 08:00 до 23:00." />
+  <meta name="theme-color" content="#090806" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Istanbul Picnic - турецкая кухня в Семее" />
+  <meta property="og:description" content="Халяль-кафе с турецким вкусом рядом: Момышулы 3, ежедневно 08:00-23:00." />
+  <meta property="og:image" content="./assets/images/hero-cafe.webp" />
+  <meta property="og:locale" content="ru_RU" />
+  <link rel="preload" href="./assets/images/hero-cafe.webp" as="image" type="image/webp" fetchpriority="high" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="menu-preview" id="menuPreview" aria-hidden="true">
+    <img id="menuPreviewImg" src="./assets/images/doner-pide.webp" alt="" />
+  </div>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="logo" data-cursor="наверх">
+        <svg class="logo__mark" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true">
+          <path d="M32 6c11 0 20 8 20 19 0 17-20 33-20 33S12 42 12 25C12 14 21 6 32 6Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M22 30c7-2 13-7 18-15 1 10-2 19-11 25 5 1 10 0 15-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="25" fill="none" stroke="currentColor" stroke-width=".7" opacity=".35"/>
+        </svg>
+        <span class="logo__text">Istanbul Picnic</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about" data-cursor="история">Атмосфера</a>
+        <a href="#zones" data-cursor="стол">Залы</a>
+        <a href="#menu" data-cursor="вкус">Меню</a>
+        <a href="#order" data-cursor="заказ">Заказ</a>
+      </nav>
+      <a class="btn btn--small magnetic" href="#order" data-cursor="whatsapp">Заказать</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__shade"></div>
+      <canvas class="hero__steam" id="steam"></canvas>
+      <div class="hero__content">
+        <span class="eyebrow reveal">Турецкая кухня · Семей · halal since 1998</span>
+        <h1 class="hero__title reveal" style="--d:.08s">Istanbul<br />Picnic</h1>
+        <p class="hero__lead reveal" style="--d:.18s">
+          Одно из первых халяль-кафе Семея, где турецкие завтраки, донер, пиде, кофе и чай собирают за столом без спешки.
+        </p>
+        <div class="hero__actions reveal" style="--d:.28s">
+          <a class="btn btn--solid magnetic" href="#order" data-cursor="заказать">Заказать в WhatsApp</a>
+          <a class="btn btn--ghost magnetic" href="#menu" data-cursor="меню">Смотреть меню</a>
+        </div>
+      </div>
+      <div class="hero__info">
+        <div class="info reveal" style="--d:.34s">
+          <span>Адрес</span>
+          <strong>Б. Момышулы, 3</strong>
+        </div>
+        <div class="info reveal" style="--d:.4s">
+          <span>Сегодня</span>
+          <strong><span class="status" id="status"><i></i><b id="statusText">...</b></span> · 08:00-23:00</strong>
+        </div>
+        <div class="info reveal" style="--d:.46s">
+          <span>Телефон</span>
+          <a href="tel:+77716242523">+7 771 624 25 23</a>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Листать вниз"><span></span></a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about__text">
+        <span class="section-kicker reveal">Первое халяльное настроение</span>
+        <h2 class="section-title reveal" style="--d:.08s">Вкус Турции рядом, знакомый Семею с 1998 года.</h2>
+        <p class="reveal" style="--d:.14s">
+          Istanbul Picnic - кафе для семейных завтраков, обедов после дел и теплых встреч вечером. Здесь держат фокус на халяльной кухне, насыщенных турецких специях и спокойном сервисе без лишней суеты.
+        </p>
+        <p class="reveal" style="--d:.2s">
+          Приходите за горячим кофе в любую погоду, попробуйте ice coffee, суп из брокколи, пиде и блюда с восточным характером.
+        </p>
+        <div class="stats reveal" style="--d:.28s">
+          <div><strong data-count="4">4</strong><span>рейтинг в 2ГИС</span></div>
+          <div><strong>750</strong><span>оценок гостей</span></div>
+          <div><strong>9 536</strong><span>подписчиков Instagram</span></div>
+        </div>
+      </div>
+      <figure class="about__media reveal" style="--d:.18s">
+        <img src="./assets/images/about-interior.webp" width="1024" height="1536" loading="lazy" decoding="async" alt="Теплый интерьер турецкого кафе Istanbul Picnic" />
+        <figcaption>Халяль · ежедневно · Семей</figcaption>
+      </figure>
+    </section>
+
+    <section class="zones section" id="zones">
+      <div class="section-head">
+        <span class="section-kicker reveal">Соберите свой picnic</span>
+        <h2 class="section-title reveal" style="--d:.08s">Выберите ритм визита.</h2>
+        <p class="reveal" style="--d:.14s">Нажмите на зону: описание сменится, а форма заказа запомнит ваш выбор.</p>
+      </div>
+      <div class="zones__layout">
+        <div class="zones__copy reveal">
+          <p id="zoneText">Мягкий старт дня: турецкий чай, свежая выпечка, яйца, зелень и долгий разговор у окна.</p>
+          <a class="btn btn--ghost magnetic" href="#order" data-cursor="выбрать">Выбрать стол</a>
+        </div>
+        <div class="zone-map reveal" id="zoneMap" style="--d:.16s">
+          <button class="zone active" type="button" data-zone="Завтрак у окна" data-text="Мягкий старт дня: турецкий чай, свежая выпечка, яйца, зелень и долгий разговор у окна."><span>01</span>Завтрак у окна</button>
+          <button class="zone" type="button" data-zone="Турецкий обед" data-text="Плотный обед с донером, пиде, супом и кофе - когда хочется быстро, горячо и по-домашнему."><span>02</span>Турецкий обед</button>
+          <button class="zone" type="button" data-zone="Семейный стол" data-text="Большой стол для гостей, которые приходят вместе: чайники, сладости, блюда на компанию и спокойный вечер."><span>03</span>Семейный стол</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu section" id="menu">
+      <div class="menu__head">
+        <div>
+          <span class="section-kicker reveal">Фирменные позиции</span>
+          <h2 class="section-title reveal" style="--d:.08s">Турецкий вкус без компромиссов.</h2>
+        </div>
+        <p class="reveal" style="--d:.14s">На desktop наведите на строку меню: превью следует за курсором и раскрывает настроение блюда.</p>
+      </div>
+      <div class="menu-list">
+        <article class="menu-item reveal" data-img="./assets/images/breakfast.webp">
+          <span>01</span><h3>Турецкий завтрак</h3><p>свежая выпечка / сыр / овощи / чай</p><strong>утро</strong>
+        </article>
+        <article class="menu-item reveal" data-img="./assets/images/doner-pide.webp">
+          <span>02</span><h3>Донер по-турецки</h3><p>халяльное мясо / зелень / соус / лепешка</p><strong>хит</strong>
+        </article>
+        <article class="menu-item reveal" data-img="./assets/images/doner-pide.webp">
+          <span>03</span><h3>Пиде из печи</h3><p>тонкое тесто / сыр / фарш / специи</p><strong>печь</strong>
+        </article>
+        <article class="menu-item reveal" data-img="./assets/images/breakfast.webp">
+          <span>04</span><h3>Суп из брокколи</h3><p>нежный крем / зелень / теплый хлеб</p><strong>легко</strong>
+        </article>
+        <article class="menu-item reveal" data-img="./assets/images/coffee-baklava.webp">
+          <span>05</span><h3>Ice coffee</h3><p>охлажденный кофе / молочная мягкость / десертный тон</p><strong>coffee</strong>
+        </article>
+        <article class="menu-item reveal" data-img="./assets/images/coffee-baklava.webp">
+          <span>06</span><h3>Турецкий кофе и пахлава</h3><p>кофе / фисташка / мед / восточная подача</p><strong>чай</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="order section" id="order">
+      <div class="order__panel">
+        <div class="order__copy reveal">
+          <span class="section-kicker">Заказ и бронь</span>
+          <h2 class="section-title">Напишите нам в WhatsApp.</h2>
+          <p>Заполните пару полей - сайт соберет аккуратное сообщение для Istanbul Picnic. Можно заказать еду, уточнить меню или забронировать стол.</p>
+          <div class="order__note">Ежедневно с 08:00 до 23:00 · Момышулы 3</div>
+        </div>
+        <form class="form reveal" id="orderForm" style="--d:.1s">
+          <label><input id="fName" name="name" type="text" autocomplete="name" required placeholder=" " /><span>Имя</span></label>
+          <label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required placeholder=" " /><span>Телефон</span></label>
+          <label><input id="fTime" name="time" type="datetime-local" placeholder=" " /><span>Дата и время</span></label>
+          <label><input id="fGuests" name="guests" type="number" min="1" max="30" value="2" placeholder=" " /><span>Гостей</span></label>
+          <label class="form__wide"><textarea id="fComment" rows="4" placeholder=" "></textarea><span>Комментарий или блюдо</span></label>
+          <button class="btn btn--solid btn--block magnetic" type="submit" data-cursor="отправить">Отправить в WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#hero" class="logo logo--footer">
+      <span class="logo__text">Istanbul Picnic</span>
+    </a>
+    <div>Бауыржана Момышулы, 3 · Семей</div>
+    <div>Пн-Вс 08:00-23:00 · <a href="tel:+77716242523">+7 771 624 25 23</a></div>
+    <a href="https://www.instagram.com/istanbul.picnic.semey" target="_blank" rel="noopener">Instagram @istanbul.picnic.semey</a>
+    <span>© <b id="year"></b> Istanbul Picnic</span>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
